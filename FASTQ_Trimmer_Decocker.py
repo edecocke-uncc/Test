@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Final exam alternative assignment (Due 12/9/2025)
 # Nicole Decocker
+import time
 
 def trash_nl(line):
     return line[:-1] if line.endswith("\n") else line
@@ -58,6 +59,19 @@ def trim_all_readlist(readlist, qscore_cut):
             num_trimmed_readlist += 1
         trimmed.append({"head": s["head"], "sequence": trimmed_sequence, "plus": s["plus"], "q_score": trimmed_q_score})
     return trimmed, any_trimmed, num_trimmed_readlist
+
+def interrupting_cow():
+    print("Knock knock.")
+    input("Press Enter...")
+    print("Who's there?")
+    input("Press Enter...")
+    print("Interrupting cow.")
+    input("Press Enter...")
+    print("Interrupting cow wh", end='')
+    time.sleep(0.5) # Dramatic pause
+    print("-MOO!")
+
+interrupting_cow()
 
 def main():
     qscore_cut = float(input("Please enter quality score cutoff: "))
