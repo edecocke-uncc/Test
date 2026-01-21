@@ -6,7 +6,7 @@ def trash_nl(line):
     return line[:-1] if line.endswith("\n") else line
 
 def rFASTQ():
-    readlist = []
+    readlist = []   # reading
     with open("assignment2v2.fastq", "r") as ahd:  
         head = ahd.readline() 
         while head != "":    
