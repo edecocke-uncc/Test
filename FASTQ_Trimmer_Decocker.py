@@ -4,7 +4,7 @@
 import time
 
 def trash_nl(line):
-    return line[:-1] if line.endswith("\n") else line
+    return line[:-1] if line.endswith("\n") else line #important 
 
 def rFASTQ():
     readlist = []
