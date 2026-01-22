@@ -60,6 +60,8 @@ def trim_all_readlist(readlist, qscore_cut):
         trimmed.append({"head": s["head"], "sequence": trimmed_sequence, "plus": s["plus"], "q_score": trimmed_q_score})
     return trimmed, any_trimmed, num_trimmed_readlist
 
+# This is a function to entertain you while the program is running
+# Documentation is cool. Keeps the flow going.
 def interrupting_cow():
     print("Knock knock.")
     input("Press Enter...")
