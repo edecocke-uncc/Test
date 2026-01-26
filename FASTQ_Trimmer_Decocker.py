@@ -20,7 +20,7 @@ def rFASTQ():
     return readlist
 
 def score_change(char):
-    return ord(char) - 64
+    return ord(char) - 64   #important change 
 
 def sld_window_trimm(sequence, q_score, qscore_cut):
     window_size = 5
